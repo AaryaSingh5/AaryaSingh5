@@ -81,7 +81,7 @@ class Aarya:
 
 <br/><br/>
 
-<img src="https://ghchart.rshah.org/36D1DC/AaryaSingh5" alt="Contribution calendar" width="90%"/>
+
 
 </div>
 
