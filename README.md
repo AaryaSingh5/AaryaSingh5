@@ -1,4 +1,4 @@
-<!-- Header -->
+<!-- Header --->
 <div align="center">
 
 <img src="./assets/banner.svg" alt="Aarya Singh banner" width="100%"/>
