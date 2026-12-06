@@ -1,7 +1,7 @@
-<!-- Header --->
+<!-- Header -->
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Aarya Singh banner" width="100%"/>
+<img src="./banner.svg" alt="Aarya Singh banner" width="100%"/>
 
 <a href="https://github.com/AaryaSingh5">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=36D1DC&center=true&vCenter=true&width=820&lines=Designing+autonomous+multi-agent+workflows;Building+multi-stage+hybrid+RAG+pipelines;Training+deep+learning+%26+RL+models;Turning+data+into+decisions+with+Data+Science;Statistical+experimentation+%26+A%2FB+testing;Engineering+medallion+data+lakehouses;Shipping+scalable+backend+microservices" alt="Typing animation"/>
@@ -96,6 +96,5 @@ class Aarya:
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1500&color=36D1DC&center=true&vCenter=true&width=520&lines=Let's+build+something+intelligent.;Open+to+collaborations" alt="Footer typing"/>
 
-<img src="./assets/footer.svg" width="100%" alt="Footer wave"/>
 
 </div>
