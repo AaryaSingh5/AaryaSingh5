@@ -81,11 +81,6 @@ class Aarya:
 
 <br/><br/>
 
-<img src="https://img.shields.io/github/followers/AaryaSingh5?style=for-the-badge&logo=github&color=0e75b6&label=Followers" alt="Followers"/>
-<img src="https://img.shields.io/github/created-at/AaryaSingh5?style=for-the-badge&logo=github&color=203a43&label=On%20GitHub%20since" alt="Joined"/>
-
-<br/><br/>
-
 <img src="https://ghchart.rshah.org/36D1DC/AaryaSingh5" alt="Contribution calendar" width="90%"/>
 
 </div>
