@@ -80,7 +80,7 @@ class Aarya:
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=AaryaSingh5&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
 <br/><br/>
-
+<img src="https://ghchart.rshah.org/36D1DC/AaryaSingh5" alt="Contribution calendar" width="90%"/>
 
 
 </div>
